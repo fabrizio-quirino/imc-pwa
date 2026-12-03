@@ -5,6 +5,7 @@ Funciona sem internet e pode ser instalada como app.
 
 Atividade "Modelos de Distribuição" da disciplina Intelligent Web Development (Faculdade Impacta).
 
+- **App publicado:** https://imc-pwa-nu.vercel.app
 - **Abordagem escolhida:** Progressive Web App (PWA)
 - **Framework:** React com Vite
 
